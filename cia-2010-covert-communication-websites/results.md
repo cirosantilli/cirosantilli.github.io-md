@@ -1,0 +1,41 @@
+# Results
+
+↑ **Parent:** [CIA 2010 covert communication websites](../cia-2010-covert-communication-websites-split.md)
+
+**Table of contents**
+
+- [Selected screenshots](selected-screenshots.md)
+- [USA spying on its own allies](usa-spying-on-its-own-allies.md)
+- [List of websites](list-of-websites.md)
+- [Possible HTML information leaks](possible-html-information-leaks.md)
+  - [Website with contact details](website-with-contact-details.md)
+    - [sabiostrategies.com](sabiostrategies-com.md)
+    - [globalemergenceadvisors.com and globalemergenceadvisorsbkserver.com](globalemergenceadvisors-com-and-globalemergenceadvisorsbkserver-com.md)
+      - [globalemergenceadvisorsbkserver.com](globalemergenceadvisorsbkserver-com.md)
+      - [globalemergenceadvisors.com](globalemergenceadvisors-com.md)
+        - [globalemergenceadvisors.com company info](globalemergenceadvisors-com-company-info.md)
+          - [Ani Ahn](ani-ahn.md)
+    - [geo-strat.net and geo-strat.com](geo-strat-net-and-geo-strat-com.md)
+      - [geo-strat.net](geo-strat-net.md)
+      - [geo-strat.com](geo-strat-com.md)
+        - [geo-strat.com company info](geo-strat-com-company-info.md)
+  - [Unconfirmed website with contact details](unconfirmed-website-with-contact-details.md)
+    - [baocontact.com](baocontact-com.md)
+    - [newel-adserver.com and neweladserver1.com](newel-adserver-com-and-neweladserver1-com.md)
+  - [mynepalnews.com Webalizer](mynepalnews-com-webalizer.md)
+  - [Possible media leaks](possible-media-leaks.md)
+
+## ↑ Ancestors (12)
+
+1. [CIA 2010 covert communication websites](../cia-2010-covert-communication-websites-split.md)
+2. [Central Intelligence Agency](../central-intelligence-agency.md)
+3. [American intelligence agency](../american-intelligence-agency.md)
+4. [United States Intelligence Community](../united-states-intelligence-community.md)
+5. [Intelligence community](../intelligence-community.md)
+6. [Secret service](../secret-service.md)
+7. [Espionage](../espionage.md)
+8. [War](../war.md)
+9. [Social science](../social-science.md)
+10. [Scientific method](../scientific-method.md)
+11. [Science](../science-split.md)
+12. [Ciro Santilli's Homepage](../split.md)
